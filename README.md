@@ -308,7 +308,7 @@ Step 5 → Check MySQL balance table → verify balances updated
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@yourname](https://github.com/yourname)
-- LinkedIn: [yourname](https://linkedin.com/in/yourname)
+- GitHub: [prasanth844](https://github.com/prasanth844))
+- LinkedIn: [manikanta-prasanth](https://www.linkedin.com/in/manikanta-prasanth-3559a41b6/))
 
 ---
